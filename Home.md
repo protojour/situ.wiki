@@ -14,7 +14,7 @@ The Situ project builds fundamental capabilities for next generation software so
 - Effect
 
 ### Cross Domain Collaboration
-Collaboration is about communication. Building common understanding and goals on what changes results in the best solutions for things we need and want.
+Collaboration is about communication. Building common understanding and goals on which changes results in the best solutions for things we need and want. It is the core of coordinating design, development and optimization.
 
 The Situ Platform is built around the concept of a service ontology model that serves as a source of truth for domain driven development.
 
