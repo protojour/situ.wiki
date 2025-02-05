@@ -27,3 +27,6 @@ The Situ Platform is built around the concept of a service ontology model that s
 ### Service Mesh
 
 ### Virtual Organism
+A modern software solution is using a network of services and the APIs reaches out to one or many clients and users. There may be far reaching integrations to external dependencies. 
+From a cybersecurity perspective, the entire network of services, clients and users become the sum of parts making up your service ecosystem or a virtual organism. 
+We think of any modern digital service as a virtual organism and like living cells, these organisms need a membrane that shields the mechanics from the environment.
