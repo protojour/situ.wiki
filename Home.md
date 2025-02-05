@@ -16,7 +16,7 @@ The Situ project builds fundamental capabilities for next generation software so
 ### Cross Domain Collaboration
 Collaboration is about communication. Building common understanding and goals on which changes results in the best solutions for things we need and want. It is the core of coordinating design, development and optimization.
 
-The Situ Platform is built around the concept of a service ontology model that serves as a source of truth for domain driven development.
+The Situ Platform is built around the concept of a service ontology model that serves as a source of truth for [domain driven development](https://en.wikipedia.org/wiki/Domain-driven_design).
 
 > An [ontology](https://en.wikipedia.org/wiki/Ontology_(information_science)) encompasses a representation, formal naming, and definitions of > the categories, properties, and relations between the concepts, data, or entities that pertain to one, many, or all [domains of discourse](https://en.wikipedia.org/wiki/Domain_of_discourse)
 
