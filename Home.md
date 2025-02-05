@@ -18,7 +18,7 @@ Collaboration is about communication. Building common understanding and goals on
 
 The Situ Platform is built around the concept of a service ontology model that serves as a source of truth for domain driven development.
 
-An [ontology](https://en.wikipedia.org/wiki/Ontology_(information_science)) encompasses a representation, formal naming, and definitions of the categories, properties, and relations between the concepts, data, or entities that pertain to one, many, or all [domains of discourse](https://en.wikipedia.org/wiki/Domain_of_discourse)
+> An [ontology](https://en.wikipedia.org/wiki/Ontology_(information_science)) encompasses a representation, formal naming, and definitions of > the categories, properties, and relations between the concepts, data, or entities that pertain to one, many, or all [domains of discourse](https://en.wikipedia.org/wiki/Domain_of_discourse)
 
 ### Service Mesh
 
