@@ -6,7 +6,7 @@ The Situ project builds fundamental capabilities for next generation software so
 - [Getting started](getting_started)
 - [Architecture](architecture)
 
-### A digital service platform
+### Service Development Life Cycle
 - Planning
 - Architecture
 - Development
