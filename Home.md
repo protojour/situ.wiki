@@ -1,7 +1,7 @@
 # The Situ Project
 The Situ project builds fundamental capabilities for next generation software solutions.
 
-Software systems is becoming an integral part of the world around us and they are growing ever more critical and complex. This pushes the expectations of system quality up and raises the bar for what software developers must be able to continuously deliver while sustaining the level of feature functionality.
+Software systems is an integral part of the world around us and they are growing ever more critical and complex. This pushes the expectations of system quality up and raises the bar for what software developers must be able to deliver while sustaining the level of feature functionality.
 
 We believe in a base capability architecture where the platforms provide common functionality that let developers focus on feature logic and user experience.
 
