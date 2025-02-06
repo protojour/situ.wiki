@@ -5,7 +5,7 @@ It does so by adopting best of breed architecture concepts to cover the needs of
 - Collaboration ( Domain Driven Development )
 - Performance ( Base Capabilities )
 - Security ( Arx Gateway and Authly entity structures )
-- Hybrid SDLC ( Run on most environments )
+- Hybrid IT ( Run on most environments )
 
 ## Base Capability Architecture
 Base Capabilities are core functional and non-functional features of most software systems, these are well known and usually provided as libraries for languages or modules and services for higher level systems. These platform capabilities are normally grouped by their functional domain area such as IAM for Identity and Access Management, DB for Data Base, API for interfaces, IPC for Inter-process Communication, ETL for Extract, Transform, Load for Processing.
