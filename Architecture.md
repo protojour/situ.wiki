@@ -22,6 +22,6 @@ The solution architecture is the top level architecture, where you break down th
 Data and interface structures should not be solved and interpreted at code-time, there are often deep understanding, nuance and hidden layers of domain knowledge in the definitions and relations of domain objects. The system ontology is a contained set of objects at your disposal and failing to maintain good separation between domain layers and implementation will lead to some strange objects being created.
 
 ## Software Architecture
-Implementation is where you realize your logic into concrete structures and integrations, it is where skill issues of developers may differ, problems may be solved elegantly or become a giant tangled mess. As developers are different, the amount of guidance they require will vary greatly as a problem may be solved in many ways in accord with the depth of knowledge of the semantic and electromechanical systems.
+Implementation is where you realize your logic into concrete structures and integrations, it is where skill issues of developers may differ, problems may be solved elegantly or become a giant tangled mess. As developers are different, the amount of guidance they require will vary greatly as a problem may be solved in many ways in accord with the depth of knowledge of the semantic and electronic systems.
 
 
