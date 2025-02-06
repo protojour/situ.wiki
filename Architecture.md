@@ -1,5 +1,5 @@
 # Situ Architecture
-The Situ Platform tries to offer system owners and developers high performance modules and a framework on how to build information driven solutions. 
+The Situ Platform tries to offer system owners and developers, high performance modules and a framework on how to build information driven solutions. 
 It does so by adopting best of breed architecture concepts to cover the needs of the most common digital service core needs.
 - Change ( Evolutionary Architecture )
 - Collaboration ( Domain Driven Development )
